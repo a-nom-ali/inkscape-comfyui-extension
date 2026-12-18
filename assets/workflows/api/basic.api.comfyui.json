@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "name": "Text to Image (SDXL)",
+  "description": "Generate an image from a prompt with the bundled SDXL text-to-image workflow.",
+  "order": 10
+}

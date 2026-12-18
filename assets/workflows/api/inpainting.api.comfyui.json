@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "name": "Inpainting (Masked)",
+  "description": "Inpaint inside a selected mask group (id containing '__mask') using the bundled inpainting workflow.",
+  "order": 30
+}

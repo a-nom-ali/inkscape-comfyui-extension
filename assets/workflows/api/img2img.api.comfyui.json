@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "name": "Image to Image (SDXL)",
+  "description": "Transform the selected SVG object with the bundled SDXL image-to-image workflow.",
+  "order": 20
+}

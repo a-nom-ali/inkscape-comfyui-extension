@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "name": "Seamless Image to Image",
+  "description": "Create seamless/tileable results from the selected object.",
+  "order": 40
+}

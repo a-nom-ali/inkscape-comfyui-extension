@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "Pose (OpenPose ControlNet)",
+  "description": "Extract a whole-body pose from the selected '__pose' image using the native SDPose nodes, then generate a 512x512 SD 1.5 image guided by the OpenPose ControlNet. Requires sdpose_wholebody_fp16.safetensors (checkpoints), v1-5-pruned-emaonly.safetensors (checkpoints), and control_v11p_sd15_openpose_fp16.safetensors (controlnet).",
+  "order": 35,
+  "defaults": {
+    "seed": -1,
+    "batch": 1,
+    "cfg_scale": 7.5,
+    "denoise": 1.0,
+    "steps": 25
+  }
+}
